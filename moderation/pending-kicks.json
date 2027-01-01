@@ -1,5 +1,41 @@
 {
-	"generatedAt": "1970-01-01T00:00:00.000Z",
+	"generatedAt": "2027-01-01T17:04:12.653Z",
 	"thresholdDays": 60,
-	"candidates": []
+	"candidates": [
+		{
+			"userId": 689829201,
+			"username": null,
+			"lastActivityIso": "2026-10-07T22:35:51.002Z"
+		},
+		{
+			"userId": 7335733248,
+			"username": null,
+			"lastActivityIso": "2026-10-26T01:34:15.161Z"
+		},
+		{
+			"userId": 331881439,
+			"username": "Ciaobella2",
+			"lastActivityIso": "2026-10-27T17:21:18.041Z"
+		},
+		{
+			"userId": 8676158094,
+			"username": "turbouserzerox",
+			"lastActivityIso": "2026-10-31T12:40:36.145Z"
+		},
+		{
+			"userId": 282554122,
+			"username": "FedericoCalo98",
+			"lastActivityIso": "2026-10-31T14:17:57.268Z"
+		},
+		{
+			"userId": 1768337867,
+			"username": "shiftingecho",
+			"lastActivityIso": "2026-11-01T15:52:52.122Z"
+		},
+		{
+			"userId": 360663692,
+			"username": "roman991",
+			"lastActivityIso": "2026-11-01T19:37:37.155Z"
+		}
+	]
 }
